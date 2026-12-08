@@ -1,8 +1,8 @@
 # Boost make.fun's newest posts on X — 7 December 2026
 
-[![make.fun](https://make.fun/api/competitions/boost-x-daily-20261207-2000/badge)](https://make.fun/bounty/boost-x-daily-20261207-2000)
-[![make.fun](https://make.fun/api/competitions/boost-x-daily-20261207-2000/badge)](https://make.fun/bounty/boost-x-daily-20261207-2000)
-[![make.fun](https://make.fun/api/competitions/boost-x-daily-20261207-2000/badge)](https://make.fun/bounty/boost-x-daily-20261207-2000)
+[![make.fun · boost-x-daily-20261207-2000](https://make.fun/badge/boost-x-daily-20261207-2000.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261207-2000/mazireal/boost-x-20261207/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261207-2000/mazireal/boost-x-20261207/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
 
 Entry for **boost-x-daily-20261207-2000** by [@mazireal](https://make.fun/@mazireal)
 on X [@wowmazi68](https://x.com/wowmazi68).
